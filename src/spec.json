@@ -1,0 +1,275 @@
+{
+  "title": "Prenotazione delle sale riunioni",
+  "description": "Calendario settimanale delle sale con gestione delle prenotazioni, disponibilità e richieste da confermare.",
+  "accent": "indigo",
+  "pages": [
+    {
+      "id": "calendario-settimanale",
+      "title": "Calendario settimanale",
+      "description": "Prenotazioni e disponibilità delle sale per la settimana corrente.",
+      "metrics": [
+        {
+          "label": "Prenotazioni confermate",
+          "value": "12"
+        },
+        {
+          "label": "In attesa di conferma",
+          "value": "3"
+        },
+        {
+          "label": "Sale disponibili oggi",
+          "value": "2"
+        },
+        {
+          "label": "Utilizzo settimanale",
+          "value": "68%"
+        }
+      ],
+      "columns": [
+        "Data",
+        "Ora",
+        "Sala",
+        "Richiedente",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "18/05/2026",
+          "09:00–10:00",
+          "Lume",
+          "Ufficio Nubi",
+          "Confermata"
+        ],
+        [
+          "18/05/2026",
+          "10:30–11:30",
+          "Vela",
+          "Ufficio Brina",
+          "Confermata"
+        ],
+        [
+          "18/05/2026",
+          "14:00–15:00",
+          "Lume",
+          "Ufficio Cobalto",
+          "In attesa"
+        ],
+        [
+          "19/05/2026",
+          "09:30–11:00",
+          "Riva",
+          "Ufficio Loto",
+          "Confermata"
+        ],
+        [
+          "19/05/2026",
+          "11:30–12:30",
+          "Vela",
+          "Ufficio Nubi",
+          "Confermata"
+        ],
+        [
+          "20/05/2026",
+          "09:00–10:30",
+          "Lume",
+          "Ufficio Brina",
+          "In attesa"
+        ],
+        [
+          "20/05/2026",
+          "13:00–14:00",
+          "Riva",
+          "Ufficio Cobalto",
+          "Confermata"
+        ],
+        [
+          "21/05/2026",
+          "10:00–11:00",
+          "Vela",
+          "Ufficio Loto",
+          "Confermata"
+        ],
+        [
+          "21/05/2026",
+          "14:30–16:00",
+          "Lume",
+          "Ufficio Nubi",
+          "Confermata"
+        ],
+        [
+          "22/05/2026",
+          "09:00–10:00",
+          "Riva",
+          "Ufficio Brina",
+          "In attesa"
+        ]
+      ],
+      "form": [
+        "Data",
+        "Ora",
+        "Sala",
+        "Richiedente",
+        "Stato"
+      ]
+    },
+    {
+      "id": "disponibilita-sale",
+      "title": "Disponibilità delle sale",
+      "description": "Elenco delle sale e delle fasce libere nella settimana.",
+      "metrics": [
+        {
+          "label": "Sale gestite",
+          "value": "3"
+        },
+        {
+          "label": "Fasce libere oggi",
+          "value": "5"
+        },
+        {
+          "label": "Sale attrezzate",
+          "value": "2"
+        }
+      ],
+      "columns": [
+        "Sala",
+        "Capienza",
+        "Dotazioni",
+        "Fascia disponibile"
+      ],
+      "rows": [
+        [
+          "Lume",
+          "12",
+          "Schermo, lavagna",
+          "18/05/2026 · 11:30–13:30"
+        ],
+        [
+          "Vela",
+          "8",
+          "Schermo",
+          "18/05/2026 · 13:00–16:00"
+        ],
+        [
+          "Riva",
+          "16",
+          "Lavagna, conferenza",
+          "18/05/2026 · 09:00–12:00"
+        ],
+        [
+          "Lume",
+          "12",
+          "Schermo, lavagna",
+          "19/05/2026 · 13:00–16:00"
+        ],
+        [
+          "Vela",
+          "8",
+          "Schermo",
+          "19/05/2026 · 09:00–11:00"
+        ],
+        [
+          "Riva",
+          "16",
+          "Lavagna, conferenza",
+          "20/05/2026 · 10:30–12:30"
+        ],
+        [
+          "Lume",
+          "12",
+          "Schermo, lavagna",
+          "21/05/2026 · 09:00–10:00"
+        ],
+        [
+          "Vela",
+          "8",
+          "Schermo",
+          "21/05/2026 · 11:30–13:30"
+        ]
+      ],
+      "form": [
+        "Sala",
+        "Capienza",
+        "Dotazioni",
+        "Fascia disponibile"
+      ]
+    },
+    {
+      "id": "richieste-da-confermare",
+      "title": "Richieste da confermare",
+      "description": "Richieste in attesa di verifica della disponibilità e conferma.",
+      "metrics": [
+        {
+          "label": "In attesa",
+          "value": "3"
+        },
+        {
+          "label": "Da verificare oggi",
+          "value": "2"
+        },
+        {
+          "label": "Richieste questa settimana",
+          "value": "7"
+        }
+      ],
+      "columns": [
+        "Data",
+        "Ora",
+        "Sala",
+        "Richiedente",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "18/05/2026",
+          "14:00–15:00",
+          "Lume",
+          "Ufficio Cobalto",
+          "In attesa"
+        ],
+        [
+          "20/05/2026",
+          "09:00–10:30",
+          "Lume",
+          "Ufficio Brina",
+          "In attesa"
+        ],
+        [
+          "22/05/2026",
+          "09:00–10:00",
+          "Riva",
+          "Ufficio Brina",
+          "In attesa"
+        ],
+        [
+          "25/05/2026",
+          "11:00–12:00",
+          "Vela",
+          "Ufficio Loto",
+          "In attesa"
+        ],
+        [
+          "26/05/2026",
+          "09:30–10:30",
+          "Riva",
+          "Ufficio Nubi",
+          "In attesa"
+        ],
+        [
+          "27/05/2026",
+          "14:00–15:30",
+          "Lume",
+          "Ufficio Cobalto",
+          "In attesa"
+        ]
+      ],
+      "form": [
+        "Data",
+        "Ora",
+        "Sala",
+        "Richiedente",
+        "Stato"
+      ]
+    }
+  ],
+  "layout": "agenda"
+}
